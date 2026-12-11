@@ -103,6 +103,7 @@ An agent runtime is the place an AI agent lives after the demo: it keeps the age
 
 ## Kubernetes runtimes
 
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Apache-2.0 control plane that runs agent runtimes such as Hermes and OpenClaw on your own Kubernetes cluster with Helm, with chat access from Slack, Teams, Telegram, Discord or email and a record of every conversation, tool call, log and cost.
 - [Agent Substrate](https://github.com/agent-substrate/substrate) - Kubernetes runtime that packs many idle stateful agents onto shared pods with suspend and resume.
 - [Ark](https://github.com/mckinsey/agents-at-scale-ark) - McKinsey's Kubernetes toolkit that defines and hosts agents and teams as custom resources.
 - [AX](https://github.com/google/ax) - Google's declarative orchestrator for running large numbers of agent tasks across a cluster.
