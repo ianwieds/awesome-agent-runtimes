@@ -99,7 +99,9 @@ An agent runtime is the place an AI agent lives after the demo: it keeps the age
 - [TanStack Workflow](https://github.com/TanStack/workflow) - Type-safe durable execution for agents, with resumable runs and compensating steps.
 - [Temporal](https://github.com/temporalio/temporal) - Durable execution platform that replays workflow history so long-running code survives failures.
 - [Trigger.dev](https://github.com/triggerdotdev/trigger.dev) - Platform for durable background tasks and agents in TypeScript, with no timeouts.
+- [VSKI](https://vski.ai/) - Backend server that keeps agent state, memory and durable workflows in one SQLite-backed deployment.
 - [Workflow SDK](https://github.com/vercel/workflow) - Vercel's TypeScript SDK that turns async functions into durable workflows that pause and resume.
+
 
 ## Kubernetes runtimes
 
